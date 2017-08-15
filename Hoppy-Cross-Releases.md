@@ -1,6 +1,6 @@
 Welcome to the HoppyReleases!
 
-Here you can download all previous versions of Hoppy Cross should something go wrong with the latest one!
+Here you can download all previous versions of Hoppy Cross and revert to latest stable release, should something go wrong with the latest one! 
 
 **Be careful: downgrading does make game progress incompatible, so wipe app data beforehand to avoid undefined behavior and/or random crashes. **
 
