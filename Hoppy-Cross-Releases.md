@@ -2,6 +2,8 @@ Welcome to the HoppyReleases!
 
 Here you can download all previous versions of Hoppy Cross should something go wrong with the latest one!
 
+**Be careful: downgrading does make game progress incompatible, so wipe app data beforehand to avoid undefined behavior and/or random crashes. **
+
 
 * February 25, 2017
 [Version 1.0.0](https://github.com/badbud/HoppyReleases/blob/master/1.apk?raw=true)
